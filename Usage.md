@@ -1,5 +1,5 @@
 ```
-usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-c COOKIE] [-t THREADS]
+usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS]
                    [--fuzzer] [--update] [--timeout] [--params] [--crawl]
                    [--skip-poc] [--skip-dom] [--headers] [-d DELAY]
 
@@ -50,3 +50,17 @@ Option: `--headers`
 This option will open your text editor (default is 'nano') and you can simply paste your HTTP headers and press `Ctrl + S` to save.
 
 ![headers demo](https://image.ibb.co/jw5NgV/Screenshot-2018-10-27-18-45-32.png)
+
+### Skip POC Generation
+Option: `--skip-poc`
+
+You can use this option if you fine the POC generation feature irritating or error prone.
+
+`python xsstrike.py -u "http://example.com/search.php?q=query" --skip-poc`
+
+### Skip POC Generation
+Option: `--skip-dom`
+
+You may want to skip DOM XSS scanning while crawling to save you time.
+
+`python xsstrike.py -u "http://example.com/search.php?q=query" --skip-dom`
