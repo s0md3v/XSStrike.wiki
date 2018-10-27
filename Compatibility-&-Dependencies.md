@@ -8,6 +8,8 @@ XSStrike has been tested on Linux (Arch, Debian, Ubnutu), Termux, Windows (7 & 1
 Mac & Windows don't support ANSI escape sequences so the output won't be colored on Mac & Windows.
 
 #### Dependencies
+- tld
 - requests
 - fuzzywuzzy
+
 Rest of the python libraries used by XSStrike are standard libraries which come preinstalled with a python interpreter.
