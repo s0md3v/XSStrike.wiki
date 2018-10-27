@@ -58,7 +58,7 @@ You can use this option if you fine the POC generation feature irritating or err
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --skip-poc`
 
-### Skip POC Generation
+### Skip DOM Scanning
 Option: `--skip-dom`
 
 You may want to skip DOM XSS scanning while crawling to save you time.
