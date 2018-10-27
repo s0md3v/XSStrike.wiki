@@ -1,0 +1,52 @@
+```
+usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-c COOKIE] [-t THREADS]
+                   [--fuzzer] [--update] [--timeout] [--params] [--crawl]
+                   [--skip-poc] [--skip-dom] [--headers] [-d DELAY]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -u, --url             target url
+  --data                post data
+  -t, --threads          number of threads
+  --fuzzer              fuzzer
+  --update              update
+  --timeout             timeout
+  --params              find params
+  --crawl               crawl
+  --skip-poc            skip poc generation
+  --skip-dom            skip dom checking
+  --headers             add headers
+  -d, --delay           delay between requests
+```
+
+### Scan a single URL
+Option: `-u` or `--url`
+
+Test a single webpage which uses GET method.
+
+`python xsstrike.py -u "http://example.com/search.php?q=query"`
+
+#### Supplying POST data
+
+`python xsstrike.py -u "http://example.com/search.php" --data "q=query"`
+
+### Crawling
+Option: `--crawl`
+
+Start crawling from the target webpage for targets and test them.
+
+`python xsstrike.py -u "http://example.com/page.php" --crawl`
+
+### Find hidden parameters
+Option: `--params`
+
+Find hidden parameters by parsing HTML & bruteforcing.
+
+`python xsstrike.py -u "http://example.com/page.php" --params`
+
+### Supply HTTP headers
+Option: `--headers`
+
+This option will open your text editor (default is 'nano') and you can simply paste your HTTP headers and press `Ctrl + S` to save.
+
+![headers demo](https://image.ibb.co/jw5NgV/Screenshot-2018-10-27-18-45-32.png)
