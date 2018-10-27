@@ -1,15 +1,15 @@
 Welcome to XSStrike wiki!
 
 ## Compatibility & Dependencies
-- Python versions
-- Operating systems
-- Colors
-- Dependencies
+- [Python versions](https://github.com/s0md3v/XSStrike/wiki/Compatibility-&-Dependencies#python-versions)
+- [Operating systems](https://github.com/s0md3v/XSStrike/wiki/Compatibility-&-Dependencies#operating-systems)
+- [Colors](https://github.com/s0md3v/XSStrike/wiki/Compatibility-&-Dependencies#colors)
+- [Dependencies](https://github.com/s0md3v/XSStrike/wiki/Compatibility-&-Dependencies#dependencies)
 
 ## Usage
-- Scanning a single URL
-- Crawl for targets
-- Supplying HTTP headers
-- Find hidden HTTP parameters
-- Skip POC generation
-- Skip DOM scanning
+- [Scan a single URL](https://github.com/s0md3v/XSStrike/wiki/Usage#scan-a-single-url)
+- [Crawling](https://github.com/s0md3v/XSStrike/wiki/Usage#crawling)
+- [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
+- [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
+- [Skip POC generation](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
+- [Skip DOM scanning](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
