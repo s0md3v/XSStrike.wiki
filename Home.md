@@ -9,6 +9,7 @@ Welcome to XSStrike wiki!
 ## Usage
 - [Scan a single URL](https://github.com/s0md3v/XSStrike/wiki/Usage#scan-a-single-url)
 - [Crawling](https://github.com/s0md3v/XSStrike/wiki/Usage#crawling)
+- [Crawling depth](https://github.com/s0md3v/XSStrike/wiki/Usage#crawling-depth)
 - [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
 - [Skip POC generation](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
