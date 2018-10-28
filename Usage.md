@@ -39,7 +39,7 @@ Start crawling from the target webpage for targets and test them.
 `python xsstrike.py -u "http://example.com/page.php" --crawl`
 
 ### Crawling depth
-Option: `-l` or `--level`| Default: `2`
+Option: `-l` or `--level` | Default: `2`
 
 This option let's you specify the depth of crawling.
 
