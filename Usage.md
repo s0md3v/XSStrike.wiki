@@ -7,7 +7,8 @@ optional arguments:
   -h, --help            show this help message and exit
   -u, --url             target url
   --data                post data
-  -t, --threads          number of threads
+  -t, --threads         number of threads
+  -l, --level           level of crawling
   --fuzzer              fuzzer
   --update              update
   --timeout             timeout
@@ -36,6 +37,13 @@ Option: `--crawl`
 Start crawling from the target webpage for targets and test them.
 
 `python xsstrike.py -u "http://example.com/page.php" --crawl`
+
+### Crawling depth
+Option: `-l` or `--level`| Default: `2`
+
+This option let's you specify the depth of crawling.
+
+`python xsstrike.py -u "http://example.com/page.php" --crawl -l 3`
 
 ### Find hidden parameters
 Option: `--params`
