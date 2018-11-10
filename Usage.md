@@ -52,6 +52,29 @@ Find hidden parameters by parsing HTML & bruteforcing.
 
 `python xsstrike.py -u "http://example.com/page.php" --params`
 
+### Number of threads
+Option: `-t` or `--threads` | Default: `2`
+
+It is possible to make concurrent requests to the target while crawling and `-t` option can be used to specify the number of concurrent requests to make.
+While threads can help to speed up crawling, they might also trigger security mechanisms. A high number of threads can also bring down small websites.
+
+`python xsstrike.py -u "http://example.com" -t 10 --crawl -l 3`
+
+### Timeout
+
+Option: `--timeout` | Default: `7`
+
+It is possible to specify a number of seconds to wait before considering the HTTP(S) request timed out.
+
+`python xsstrike.py -u "http://example.com/page.php?q=query" --timeout=4`
+
+### Delay
+Option: `-d` or `--delay` | Default: `0`
+
+It is possible to specify a number of seconds to hold between each HTTP(S) request. The valid value is a int, for instance 1 means a second.
+
+`python xsstrike.py -u "http://example.com/page.php?q=query" -d 2`
+
 ### Supply HTTP headers
 Option: `--headers`
 
@@ -72,3 +95,10 @@ Option: `--skip-dom`
 You may want to skip DOM XSS scanning while crawling to save you time.
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --skip-dom`
+
+### Update
+Option: `--update`
+
+If this option is enabled, XSStrike will check for updates. If a newer version will available, XSStrike will download and merge the updates into the current directory without overwriting other files.
+
+`python xsstrike.py --update`
