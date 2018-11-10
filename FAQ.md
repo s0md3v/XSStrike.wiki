@@ -4,7 +4,7 @@
 Because it is.
 
 #### I like the project, what enhancements and features I can expect in future?
-To see what is being worked on, check the [development board] of XSStrike.
+To see what is being worked on, check the [development board](https://github.com/s0md3v/XSStrike/projects/2) of XSStrike.
 XSStrike will get the following updates in near future:
 - Dynamic JS parsing for better DOM XSS scanning
 - A dedicated filter bypassing engine
