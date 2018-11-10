@@ -12,4 +12,6 @@ Mac & Windows don't support ANSI escape sequences so the output won't be colored
 - requests
 - fuzzywuzzy
 
+> **Note: ** Use `pip3` instead of `pip` to install dependencies.
+
 Rest of the python libraries used by XSStrike are standard libraries which come preinstalled with a python interpreter.
