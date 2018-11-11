@@ -23,7 +23,8 @@ When XSStrike outputs a payload, it also prints it's two properties:
 - Confidence: Confidence of developer on the payload, `0-10`
 
 If a payload has confidence `10` and it's efficiency is 100%. It will work for sure.
-Yes, it can have false negatives. For example, `srcdoc` or `href` specific injections aren't supported at all.
+Payloads with efficiency less than 95 isn't not even printed on screen, so confidence is the measure you should have faith in.\
+Lower confidence = lesser chances of working.
 
 #### Tool `xyz` works against the target, while XSStrike doesn't!
 Please use that other tool.
