@@ -62,3 +62,7 @@ As the name suggests, it detects most common WAFs by checking headers, status co
 
 ### utils.py
 It is a collection of small utility functions that are used throughout the code.
+- **closest:** It accepts a number and a list of numbers, and then returns a number from that list which is closest to the provided number.
+- **fillHoles:** It accepts two lists containing numbers and combines them to form a new list where the elements are arranged in ascending order.
+- **randomUpper:** Converts random alphabets in a string to uppercase.
+- **genGen:** Generates payload for HTML context. It's been placed in `utils.py` since it's been used more than one time in `generator.py`.
