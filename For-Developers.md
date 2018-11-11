@@ -42,7 +42,23 @@ It parses the response of the target webpage and figures out the following thing
 - **Attribute:** The attribute name in case of `attribute` context.
 - **Tag** The tag name in case of `attribute` context.
 
+### jsContexter.py
+It is a javascript parser which returns a string which can be used to break out of the context.
+
 ### checker.py
 Whenever XSStrike needs to inject a string and observe the response, this module is called.
 It stores the positions of the reflections when first contact is made to the target for parsing and then uses those positions to locate the reflections in all the injections afterwards.
 The injected string and the reflected strings are compared by using [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance) and it returns how much similar both strings are. The value ranges from 0-100 and is called efficiency of the injected string i.e. payload.
+
+### filterChecker.py
+It checks all the special characters to be used while generating a payload to see if they are getting escaped or not. It uses `checker.py` for this purpose.
+
+### generator.py
+This is the payload engine, it analyses the information returned by `htmlParser.py` and `filterChecker.py` to see if any payload scheme can work in those conditions.\
+It should be noted that, it assign an attribute named `confidence` to each payload group which represents how much confidence developer has on that payload group. It varies from 0-10, higher the better.
+
+### wafDetector.py
+As the name suggests, it detects most common WAFs by checking headers, status code and response.
+
+### utils.py
+It is a collection of small utility functions that are used throughout the code.
