@@ -14,6 +14,7 @@ optional arguments:
   --timeout             timeout
   --params              find params
   --crawl               crawl
+  --skip                skip confirmation dialogue and poc
   --skip-poc            skip poc generation
   --skip-dom            skip dom checking
   --headers             add headers
@@ -88,6 +89,13 @@ Option: `--fuzzer`
 The fuzzer is meant to test filters and Web Application Firewalls. It is painfully slow because it sends randomly* delay requests and the delay can be upto 30 seconds. To minimize the delay, set the delay to 1 second by using the `-d` option.
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --fuzzer`
+
+### Skip Confirmation Prompt
+Option: `--skip`
+
+If you want XSStrike to continue the scan if a working payload found without asking you if you want to continue scanning then you can use this option. It will skip POC generation as well.
+
+`python xsstrike.py -u "http://example.com/search.php?q=query" --skip`
 
 ### Skip POC Generation
 Option: `--skip-poc`
