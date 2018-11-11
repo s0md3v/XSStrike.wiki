@@ -29,10 +29,8 @@ Yes, it can have false negatives. For example, `srcdoc` or `href` specific injec
 Please use that other tool.
 
 #### Can I copy it's code?
-XSStrike v3 doesn't have a license atm and according to the international guidelines, using code from a software without license is illegal.
-
-#### But I will give you credits, is that okay?
-Nope, still illegal.
+Yes, as long as you state changes and release your software under the same license. For more information, please read the license.
+If you don't follow the conditions, you might get into trouble.
 
 #### What if I want to embed it into a proprietary software?
 You can mail me s0md3v@gmail.com to buy a license.
