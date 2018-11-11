@@ -2,7 +2,7 @@ A thorough explanation of different modules and the overall work flow.
 
 ## Modules
 
-#### config.py
+### config.py
 
 This file holds various variables that are used throughout the code.\
 Here's a comprehensive list of all the variables:
