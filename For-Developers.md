@@ -27,3 +27,22 @@ Here's a comprehensive list of all the variables:
 - **fuzzes:** Strings to be sent while fuzzing a target
 - **headers:** Default headers to be sent
 - **blindParams:** List of common parameter names for parameter discovery
+
+### colors.py
+It contains ANSI escape sequences which produce colored output.
+
+### requester.py
+XSStrike makes all the HTTP requests with this module. It accepts following self explanatory parameters:\
+`url`, `data`, `headers`, `GET`, `delay`, `timeout`
+
+### htmlParser.py
+It parses the response of the target webpage and figures out the following things:
+- **Context:** Contexts where the input is getting reflected. It can be `html`, `attribute`, `script` or `comment`
+- **Breaker:** Breaker is the term given to a string which should be used for breaking out of the string.
+- **Attribute:** The attribute name in case of `attribute` context.
+- **Tag** The tag name in case of `attribute` context.
+
+### checker.py
+Whenever XSStrike needs to inject a string and observe the response, this module is called.
+It stores the positions of the reflections when first contact is made to the target for parsing and then uses those positions to locate the reflections in all the injections afterwards.
+The injected string and the reflected strings are compared by using [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance) and it returns how much similar both strings are. The value ranges from 0-100 and is called efficiency of the injected string i.e. payload.
