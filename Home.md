@@ -16,6 +16,7 @@ Welcome to XSStrike wiki!
 - [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
 - [Fuzzing](https://github.com/s0md3v/XSStrike/wiki/Usage#fuzzing)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
+- [Skip confirmation prompt](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-confirmation-prompt)
 - [Skip POC generation](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
 - [Skip DOM scanning](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
 - [Update](https://github.com/s0md3v/XSStrike/wiki/Usage#update)
