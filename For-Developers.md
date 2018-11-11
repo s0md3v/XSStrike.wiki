@@ -66,3 +66,16 @@ It is a collection of small utility functions that are used throughout the code.
 - **fillHoles:** It accepts two lists containing numbers and combines them to form a new list where the elements are arranged in ascending order.
 - **randomUpper:** Converts random alphabets in a string to uppercase.
 - **genGen:** Generates payload for HTML context. It's been placed in `utils.py` since it's been used more than one time in `generator.py`.
+
+### zetanize.py
+It parses a html document (response) to extract html forms.
+
+### photon.py
+It recursively crawls the website using the input URL as seeds and sends the response returned to `zetanize.py` for extracting the forms and once the crawling is finished, it returns all the extracted forms.
+
+### prompt.py
+It opens your favorite text editor (default: `nano`) and let's you paste your HTTP headers in there for using with XSStrike.
+
+### dom.py
+It finds potentially vulnerable sources and sinks with regular expressions.
+I will be improved in near future.
