@@ -7,6 +7,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -u, --url             target url
   --data                post data
+  -f, --file            load payloads from a file
   -t, --threads         number of threads
   -l, --level           level of crawling
   --fuzzer              fuzzer
@@ -45,6 +46,15 @@ Option: `-l` or `--level` | Default: `2`
 This option let's you specify the depth of crawling.
 
 `python xsstrike.py -u "http://example.com/page.php" --crawl -l 3`
+
+### Bruteforce payloads from a file
+Option: `-f` or `--file`
+
+You can load payloads from a file and check if they work. XSStrike will not perform any analysis in this mode.
+
+`python3 xsstrike.py -u "http://example.com/page.php" -f /path/to/file.txt`
+
+Using `default` as file path with load XSStrike's default payloads.
 
 ### Find hidden parameters
 Option: `--params`
