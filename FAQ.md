@@ -1,5 +1,10 @@
 ## Frequently Asked Questions
 
+#### It says fuzzywuzzy is not installed but its.
+Well it's because XSStrike runs on python3 and you have to install the module with `pip3` as follows:
+
+`pip3 install fuzzywuzzy`
+
 #### Why XSStrike boasts that it is the most advanced XSS detection suite?
 Because it is.
 
