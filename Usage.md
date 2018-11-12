@@ -86,7 +86,7 @@ This option will open your text editor (default is 'nano') and you can simply pa
 ### Fuzzing
 Option: `--fuzzer`
 
-The fuzzer is meant to test filters and Web Application Firewalls. It is painfully slow because it sends randomly* delay requests and the delay can be upto 30 seconds. To minimize the delay, set the delay to 1 second by using the `-d` option.
+The fuzzer is meant to test filters and Web Application Firewalls. It is painfully slow because it sends randomly* delay requests and the delay can be up to 30 seconds. To minimize the delay, set the delay to 1 second by using the `-d` option.
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --fuzzer`
 
