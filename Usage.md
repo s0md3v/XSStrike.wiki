@@ -52,7 +52,7 @@ Option: `-f` or `--file`
 
 You can load payloads from a file and check if they work. XSStrike will not perform any analysis in this mode.
 
-`python3 xsstrike.py -u "http://example.com/page.php" -f /path/to/file.txt`
+`python3 xsstrike.py -u "http://example.com/page.php?q=query" -f /path/to/file.txt`
 
 Using `default` as file path with load XSStrike's default payloads.
 
