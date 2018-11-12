@@ -13,6 +13,7 @@ Welcome to XSStrike wiki!
 - [Number of threads](https://github.com/s0md3v/XSStrike/wiki/Usage#number-of-threads)
 - [Timeout](https://github.com/s0md3v/XSStrike/wiki/Usage#timeout)
 - [Delay](https://github.com/s0md3v/XSStrike/wiki/Usage#delay)
+- [Bruteforce payloads from a file](https://github.com/s0md3v/XSStrike/wiki/Usage#bruteforce-payloads-from-a-file)
 - [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
 - [Fuzzing](https://github.com/s0md3v/XSStrike/wiki/Usage#fuzzing)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
