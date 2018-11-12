@@ -1,6 +1,6 @@
 ## Frequently Asked Questions
 
-#### It says fuzzywuzzy is not installed but its.
+#### It says fuzzywuzzy is not installed but it is.
 Well it's because XSStrike runs on python3 and you have to install the module with `pip3` as follows:
 
 `pip3 install fuzzywuzzy`
