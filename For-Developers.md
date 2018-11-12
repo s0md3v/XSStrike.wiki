@@ -88,3 +88,12 @@ It sends "not-so-malicious" strings defined in `config.py` with random delays to
 
 ### arjun.py
 It makes requests to the webpage with common parameter names defined in `config.py`, if value of the parameter reflected into the webpage, it is used for further testing
+
+## Workflow
+### Testing a webpage
+#### Step 1.
+Start with the first parameter and it's replace its value with `xsschecker` defined in `config.py`, make a request with this data using `requester.py` and feed the response to `htmlParser.py` which returns context information.\
+Now feed the context information to `filterChecker.py` which sends all the character required for generating payloads to `checker.py` one by one. `checker.py` makes request to the target with the strings and returns `efficiency` by comparing injected and reflected string.
+The efficiency information is added to the context information and is sent to `generator.py` which evaluates it and generates payloads if possible.
+`generator.py` returns payloads ordered by `confidence`.
+Payloads with higher `confidence` value are tried first. They are sent one by one to `checker.py` which again returns the `efficiency` of each injected payload. If the `efficiency` is greater than `minEfficiency` defined in `config.py`, the payload is marked as successful and displayed to the user.
