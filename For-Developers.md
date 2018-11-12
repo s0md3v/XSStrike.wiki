@@ -91,7 +91,6 @@ It makes requests to the webpage with common parameter names defined in `config.
 
 ## Workflow
 ### Testing a webpage
-#### Step 1.
 Start with the first parameter and it's replace its value with `xsschecker` defined in `config.py`, make a request with this data using `requester.py` and feed the response to `htmlParser.py` which returns context information.\
 Now feed the context information to `filterChecker.py` which sends all the character required for generating payloads to `checker.py` one by one. `checker.py` makes request to the target with the strings and returns `efficiency` by comparing injected and reflected string.
 The efficiency information is added to the context information and is sent to `generator.py` which evaluates it and generates payloads if possible.
