@@ -81,7 +81,10 @@ It finds potentially vulnerable sources and sinks with regular expressions.
 I will be improved in near future.
 
 ### fuzzer.py
-It sends "not-so-malicious" strings with random delays to see what's being blocked by the WAF and what isn't.
+It sends "not-so-malicious" strings defined in `config.py` with random delays to see what's being blocked by the WAF and what isn't.
 
 ### updater.py
 `config.py` contains a variable named `changes` which contains changelog of the current build. When updater is called, it compares local and github copy of `config.py`, if the value of `changes` variable is different, user is prompted for update.
+
+### arjun.py
+It makes requests to the webpage with common parameter names defined in `config.py`, if value of the parameter reflected into the webpage, it is used for further testing
