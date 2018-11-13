@@ -5,6 +5,10 @@ Well it's because XSStrike runs on python3 and you have to install the module wi
 
 `pip3 install fuzzywuzzy`
 
+### What's up with Blind XSS?
+Register on [xsshunter.com](https://xsshunter.com), copy your payload in `/core/config.py` within `blindPayload` variable. That's it.\
+Then you can use the `--blind` option while crawling to make XSStrike inject your blind XSS payload in each parameter of each form.
+
 #### Why XSStrike boasts that it is the most advanced XSS detection suite?
 Because it is.
 
@@ -13,10 +17,8 @@ To see what is being worked on, check the [development board](https://github.com
 XSStrike will get the following updates in near future:
 - Dynamic JS parsing for better DOM XSS scanning
 - A dedicated filter bypassing engine
-- Enhanced WAF evasion capabilities by WAF reversing
-- Blind XSS support
+- Enhanced WAF evasion capabilities by WAF rules reversing
 - Proxy support
-- Verbose output toggle
 
 #### How does XSStrike decide if the injection was successful without a browser engine?
 Because it knows what it is doing. It crafts payloads itself based on the context of the reflection, then it injects a payload only if the characters included in the payload are not being escaped.
