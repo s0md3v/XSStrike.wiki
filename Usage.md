@@ -1,7 +1,7 @@
 ```
 usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS]
                    [--fuzzer] [--update] [--timeout] [--params] [--crawl]
-                   [--verbose] [--skip-dom] [--headers] [-d DELAY]
+                   [--verbose] [--skip-dom] [--headers] [-d DELAY] [-e ENCODING]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -11,6 +11,7 @@ optional arguments:
   -f, --file            load payloads from a file
   -t, --threads         number of threads
   -l, --level           level of crawling
+  -t, --encode          payload encoding
   --fuzzer              fuzzer
   --update              update
   --timeout             timeout
@@ -93,6 +94,16 @@ Option: `--headers`
 This option will open your text editor (default is 'nano') and you can simply paste your HTTP headers and press `Ctrl + S` to save.
 
 ![headers demo](https://image.ibb.co/jw5NgV/Screenshot-2018-10-27-18-45-32.png)
+
+### Payload Encoding
+Option: `-e` or `--encode`
+
+XSStrike can encode payloads on demand. Following encodings are supported as of now:
+- `base64`
+
+`python xsstrike.py -u "http://example.com/page.php?q=query" -e base64`
+
+Want an encoding to be supported? [Open an issue](https://github.com/s0md3v/XSStrike/issues).
 
 ### Fuzzing
 Option: `--fuzzer`
