@@ -9,6 +9,8 @@ Well it's because XSStrike runs on python3 and you have to install the module wi
 Register on [xsshunter.com](https://xsshunter.com), copy your payload in `/core/config.py` within `blindPayload` variable. That's it.\
 Then you can use the `--blind` option while crawling to make XSStrike inject your blind XSS payload in each parameter of each form.
 
+> You can set up your own server and script instead of getting one from xsshunter.com but I recommend it because it's free, easy and open source.
+
 #### Why XSStrike boasts that it is the most advanced XSS detection suite?
 Because it is.
 
