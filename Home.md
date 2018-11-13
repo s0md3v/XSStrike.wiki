@@ -15,6 +15,7 @@ Welcome to XSStrike wiki!
 - [Delay](https://github.com/s0md3v/XSStrike/wiki/Usage#delay)
 - [Payload Encoding](https://github.com/s0md3v/XSStrike/wiki/Usage#payload-encoding)
 - [Bruteforce payloads from a file](https://github.com/s0md3v/XSStrike/wiki/Usage#bruteforce-payloads-from-a-file)
+- [Blind XSS](https://github.com/s0md3v/XSStrike/wiki/Usage#blind-xss)
 - [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
 - [Fuzzing](https://github.com/s0md3v/XSStrike/wiki/Usage#fuzzing)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
