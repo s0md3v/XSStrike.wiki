@@ -5,7 +5,7 @@ Well it's because XSStrike runs on python3 and you have to install the module wi
 
 `pip3 install fuzzywuzzy`
 
-### What's up with Blind XSS?
+#### What's up with Blind XSS?
 Register on [xsshunter.com](https://xsshunter.com), copy your payload in `/core/config.py` within `blindPayload` variable. That's it.\
 Then you can use the `--blind` option while crawling to make XSStrike inject your blind XSS payload in each parameter of each form.
 
