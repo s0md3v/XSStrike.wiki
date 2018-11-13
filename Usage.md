@@ -1,6 +1,6 @@
 ```
 usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS]
-                   [--fuzzer] [--update] [--timeout] [--params] [--crawl]
+                   [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
                    [--verbose] [--skip-dom] [--headers] [-d DELAY] [-e ENCODING]
 
 optional arguments:
@@ -17,8 +17,8 @@ optional arguments:
   --timeout             timeout
   --params              find params
   --crawl               crawl
+  --blind               inject blind xss payloads while crawling
   --skip                skip confirmation dialogue and poc
-  --skip-poc            skip poc generation
   --skip-dom            skip dom checking
   --headers             add headers
   -d, --delay           delay between requests
@@ -94,6 +94,13 @@ Option: `--headers`
 This option will open your text editor (default is 'nano') and you can simply paste your HTTP headers and press `Ctrl + S` to save.
 
 ![headers demo](https://image.ibb.co/jw5NgV/Screenshot-2018-10-27-18-45-32.png)
+
+### Blind XSS
+Option: `--blind`
+
+Using this option while crawling will make XSStrike inject your blind XSS payload defined in `core/config.py` to be injected to every parameter of every HTML form.
+
+`python xsstrike.py -u http://example.com/page.php?q=query --crawl --blind`
 
 ### Payload Encoding
 Option: `-e` or `--encode`
