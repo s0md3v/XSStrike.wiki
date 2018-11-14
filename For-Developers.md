@@ -38,7 +38,7 @@ XSStrike makes all the HTTP requests with this module. It accepts following self
 ### htmlParser.py
 It parses the response of the target webpage and figures out the following things:
 - **Context:** Contexts where the input is getting reflected. It can be `html`, `attribute`, `script` or `comment`
-- **Breaker:** Breaker is the term given to a string which should be used for breaking out of the string.
+- **Breaker:** Breaker is the term given to a string which should be used for breaking out of the context.
 - **Attribute:** The attribute name in case of `attribute` context.
 - **Tag** The tag name in case of `attribute` context.
 
