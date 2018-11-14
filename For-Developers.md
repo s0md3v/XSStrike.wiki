@@ -22,7 +22,7 @@ Here's a comprehensive list of all the variables:
 - **eFillings:** Characters that can be used between = and JavaScript function or event handler.
 - **fillings:** Strings that can be used instead of space
 - **eventHandlers:** Event handlers and the tags compatible with them to be used while generating payloads
-- **functions:** JavaScript functions that server as POC of the payload
+- **functions:** JavaScript functions that serve as POC of the payload
 - **payloads:** Payloads for filter and WAF evasion
 - **fuzzes:** Strings to be sent while fuzzing a target
 - **headers:** Default headers to be sent
