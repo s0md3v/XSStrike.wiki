@@ -123,7 +123,7 @@ The fuzzer is meant to test filters and Web Application Firewalls. It is painful
 ### Using Proxies
 Option: `--proxy` **|** Default `0.0.0.0:8080`
 
-You have to set up your prox(y|ies) in `core/config.py` and then you can use the `--proxy` switch to use them whenever you want.
+You have to set up your prox(y|ies) in `core/config.py` and then you can use the `--proxy` switch to use them whenever you want.\
 More information on setting up proxies can be found [here](http://docs.python-requests.org/en/master/user/advanced/#proxies).
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --proxy`
