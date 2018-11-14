@@ -1,7 +1,7 @@
 ```
 usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS]
                    [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
-                   [--verbose] [--skip-dom] [--headers] [-d DELAY] [-e ENCODING]
+                   [--verbose] [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -17,6 +17,7 @@ optional arguments:
   --timeout             timeout
   --params              find params
   --crawl               crawl
+  --proxy               use prox(y|ies)
   --blind               inject blind xss payloads while crawling
   --skip                skip confirmation dialogue and poc
   --skip-dom            skip dom checking
@@ -118,6 +119,13 @@ Option: `--fuzzer`
 The fuzzer is meant to test filters and Web Application Firewalls. It is painfully slow because it sends randomly* delay requests and the delay can be up to 30 seconds. To minimize the delay, set the delay to 1 second by using the `-d` option.
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --fuzzer`
+
+### Using Proxies
+Option: `--proxy` **|** Default `0.0.0.0:8080`
+You have to set up your prox(y|ies) in `core/config.py` and then you can use the `--proxy` switch to use them whenever you want.
+More information on setting up proxies can be found [here](http://docs.python-requests.org/en/master/user/advanced/#proxies).
+
+`python xsstrike.py -u "http://example.com/search.php?q=query" --proxy`
 
 ### Skip Confirmation Prompt
 Option: `--skip`
