@@ -20,10 +20,13 @@ XSStrike will get the following updates in near future:
 - ~Blind XSS~
 - ~Proxy support~
 - ~Verbose output toggle~
+- Better detection mechanism
 - Dynamic JS parsing for better DOM XSS scanning
 - A dedicated filter bypassing engine
 - Enhanced WAF evasion capabilities by WAF rules reversing
-- Proxy support
+- XSStrike API
+- XSStrike browser extension
+- XSStrike Burp Suite plugin
 
 #### How does XSStrike decide if the injection was successful without a browser engine?
 Because it knows what it is doing. It crafts payloads itself based on the context of the reflection, then it injects a payload only if the characters included in the payload are not being escaped.
