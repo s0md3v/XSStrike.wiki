@@ -18,6 +18,7 @@ Welcome to XSStrike wiki!
 - [Blind XSS](https://github.com/s0md3v/XSStrike/wiki/Usage#blind-xss)
 - [Supplying HTTP headers](https://github.com/s0md3v/XSStrike/wiki/Usage#supply-http-headers)
 - [Fuzzing](https://github.com/s0md3v/XSStrike/wiki/Usage#fuzzing)
+- [Using proxies](https://github.com/s0md3v/XSStrike/wiki/Usage#using-proxies)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
 - [Verbose Output](https://github.com/s0md3v/XSStrike/wiki/Usage#verbose-output)
 - [Skip confirmation prompt](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-confirmation-prompt)
