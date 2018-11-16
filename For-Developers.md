@@ -10,6 +10,7 @@ This file holds various variables that are used throughout the code.\
 Here's a comprehensive list of all the variables:
 - **changes:** It contains the changelog to be displayed when a user checks for update.
 - **xsschecker:** This non malicious string is used as a probe to detect reflection contexts.
+- **proxies:** Proxies to be used
 - **minEfficiency:** Payloads with efficiency lower than this value will not be displayed to the user.
 - **delay:** Default delay between requests.
 - **threadCount:** Default number of threads.
@@ -58,7 +59,7 @@ This is the payload engine, it analyses the information returned by `htmlParser.
 It should be noted that, it assign an attribute named `confidence` to each payload group which represents how much confidence developer has on that payload group. It varies from 0-10, higher the better.
 
 ### wafDetector.py
-As the name suggests, it detects most common WAFs by checking headers, status code and response.
+As the name suggests, it detects most common WAFs by comparing headers, status code and response against signatures defined in `/db/wafSignatures.json`.
 
 ### utils.py
 It is a collection of small utility functions that are used throughout the code.
@@ -91,8 +92,12 @@ It makes requests to the webpage with common parameter names defined in `config.
 
 ## Workflow
 ### Testing a webpage
-Start with the first parameter and it's replace its value with `xsschecker` defined in `config.py`, make a request with this data using `requester.py` and feed the response to `htmlParser.py` which returns context information.\
-Now feed the context information to `filterChecker.py` which sends all the character required for generating payloads to `checker.py` one by one. `checker.py` makes request to the target with the strings and returns `efficiency` by comparing injected and reflected string.
-The efficiency information is added to the context information and is sent to `generator.py` which evaluates it and generates payloads if possible.
-`generator.py` returns payloads ordered by `confidence`.
-Payloads with higher `confidence` value are tried first. They are sent one by one to `checker.py` which again returns the `efficiency` of each injected payload. If the `efficiency` is greater than `minEfficiency` defined in `config.py`, the payload is marked as successful and displayed to the user.
+- Start with the first parameter and it's replace its value with `xsschecker` defined in `config.py`.
+- Make a request with this data using `requester.py` and feed the response to `dom.py` which uses regular expression to find potentially vulnerable sources and sinks.
+- The same response is then feeded to`htmlParser.py` which returns context information.
+- Supply the context information to `filterChecker.py` which sends all the character required for generating payloads to `checker.py` one by one.
+- `checker.py` makes request to the target with the strings given by `filterChecker.py` and returns `efficiency` by comparing injected and reflected string.
+- This efficiency information is added to the context information and is sent to `generator.py` which evaluates it and generates payloads if possible.
+- `generator.py` returns payloads ordered by `confidence`.
+- Payloads with higher `confidence` value are tried first. They are sent one by one to `checker.py` which again returns the `efficiency` of each injected payload. 
+- If the `efficiency` is greater than `minEfficiency` defined in `config.py`, the payload is marked as successful and displayed to the user.
