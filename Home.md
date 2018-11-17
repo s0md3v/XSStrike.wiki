@@ -10,6 +10,7 @@ Welcome to XSStrike wiki!
 - [Scan a single URL](https://github.com/s0md3v/XSStrike/wiki/Usage#scan-a-single-url)
 - [Crawling](https://github.com/s0md3v/XSStrike/wiki/Usage#crawling)
 - [Crawling depth](https://github.com/s0md3v/XSStrike/wiki/Usage#crawling-depth)
+- [Testing/Crawling URLs from a file](https://github.com/s0md3v/XSStrike/wiki/Usage#testingcrawling-urls-from-a-file)
 - [Number of threads](https://github.com/s0md3v/XSStrike/wiki/Usage#number-of-threads)
 - [Timeout](https://github.com/s0md3v/XSStrike/wiki/Usage#timeout)
 - [Delay](https://github.com/s0md3v/XSStrike/wiki/Usage#delay)
