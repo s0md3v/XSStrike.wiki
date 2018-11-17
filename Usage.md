@@ -1,5 +1,5 @@
 ```
-usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS]
+usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS] [--seeds SEEDS]
                    [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
                    [--verbose] [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
 
@@ -12,6 +12,7 @@ optional arguments:
   -t, --threads         number of threads
   -l, --level           level of crawling
   -t, --encode          payload encoding
+  --seeds               load urls from a file as seeds
   --fuzzer              fuzzer
   --update              update
   --timeout             timeout
@@ -49,6 +50,17 @@ Option: `-l` or `--level` | Default: `2`
 This option let's you specify the depth of crawling.
 
 `python xsstrike.py -u "http://example.com/page.php" --crawl -l 3`
+
+### Testing/Crawling URLs from a file
+Option: `--seeds`
+
+If you want to test URLs from a file or just simply want to add seeds for crawling, you can use the `--seeds` option.
+
+`python xsstrike.py --seeds urls.txt`
+
+or
+
+`python xsstrike.py -u "http://example.com" -l 3 --seeds urls.txt`
 
 ### Bruteforce payloads from a file
 Option: `-f` or `--file`
