@@ -1,6 +1,6 @@
 ```
 usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS] [--seeds SEEDS]
-                   [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
+                   [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind] [--json]
                    [--verbose] [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
 
 optional arguments:
@@ -12,6 +12,7 @@ optional arguments:
   -t, --threads         number of threads
   -l, --level           level of crawling
   -t, --encode          payload encoding
+  --json                treat post data as json
   --seeds               load urls from a file as seeds
   --fuzzer              fuzzer
   --update              update
@@ -36,6 +37,10 @@ Test a single webpage which uses GET method.
 #### Supplying POST data
 
 `python xsstrike.py -u "http://example.com/search.php" --data "q=query"`
+
+### Treat POST data as JSON
+Option: `--json`
+`python xsstrike.py -u "http://example.com/search.php" --data '{"q":"query"} --json'`
 
 ### Crawling
 Option: `--crawl`
