@@ -1,5 +1,14 @@
 ## Frequently Asked Questions
 
+#### There's some error related to geckodriver.
+Download the latest `geckodriver` build for your architecture from [here](https://github.com/mozilla/geckodriver/releases).
+- mkdir geckodriver
+- tar -xzf geckodriver-v0.23.0-linux64.tar.gz -C geckodriver
+- export PATH=$PATH:$PWD/geckodriver
+
+Windows users can follow [this](www.google.co.in/search?q=geckodriver+in+windows).
+Mac users can follow [this](www.google.co.in/search?q=geckodriver+in+mac).
+
 #### It says fuzzywuzzy is not installed but it is.
 Well it's because XSStrike runs on python3 and you have to install the module with `pip3` as follows:
 
@@ -20,26 +29,21 @@ XSStrike will get the following updates in near future:
 - ~Blind XSS~
 - ~Proxy support~
 - ~Verbose output toggle~
+- ~Browser engine integration~
 - Better detection mechanism
 - Dynamic JS parsing for better DOM XSS scanning
 - A dedicated filter bypassing engine
 - Enhanced WAF evasion capabilities by WAF rules reversing
 - XSStrike API
-- XSStrike browser extension
-- XSStrike Burp Suite plugin
+- XSStrike browser extension `in progress`
+- XSStrike Burp Suite plugin `in progress`
 
-#### How does XSStrike decide if the injection was successful without a browser engine?
-Because it knows what it is doing. It crafts payloads itself based on the context of the reflection, then it injects a payload only if the characters included in the payload are not being escaped.
-After injecting the payload, it compares the reflected string with the injected string using levenshtein algorithm.
+### What's the false positive/negative rate?
+There can be false positives while crawling because crawling skips thorough checks. If XSStrike marks a webpage as vulnerable while crawling, you should run a scan on that particular webpage for thorough scanning.
 
-### Does that mean it doesn't have false negatives or false positives?
-When XSStrike outputs a payload, it also prints it's two properties:
-- Efficiency: The similarity between reflected and injected string `0%-100%`
-- Confidence: Confidence of developer on the payload, `0-10`
+When you scan a single webpage, XSStrike makes use of a browser engine to ensure that the payload works and hence ensures zero false positives.
 
-If a payload has confidence `10` and it's efficiency is 100%. It will work for sure.
-Payloads with efficiency less than 95 isn't not even printed on screen, so confidence is the measure you should have faith in.\
-Lower confidence = lesser chances of working.
+XSStrike already covers all the common + some special contexts but there can be false negatives if the injection requires some special strategy.
 
 #### Tool `xyz` works against the target, while XSStrike doesn't!
 Please use that other tool.
