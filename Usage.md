@@ -1,6 +1,6 @@
 ```
-usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS] [--seeds SEEDS]
-                   [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind] [--json]
+usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS] [--seeds SEEDS] [--json] [--path]
+                   [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
                    [--verbose] [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
 
 optional arguments:
@@ -13,6 +13,7 @@ optional arguments:
   -l, --level           level of crawling
   -t, --encode          payload encoding
   --json                treat post data as json
+  --path                inject payloads in the path
   --seeds               load urls from a file as seeds
   --fuzzer              fuzzer
   --update              update
@@ -38,8 +39,18 @@ Test a single webpage which uses GET method.
 
 `python xsstrike.py -u "http://example.com/search.php" --data "q=query"`
 
+### Testing URL path components
+Option: `--path`
+
+Want to inject payloads in the URL path like `http://example.com/search/<payload>`, you can do that with `--path` switch.
+
+`python xsstrike.py -u "http://example.com/search/form/query" --path`
+
 ### Treat POST data as JSON
 Option: `--json`
+
+This switch can be used to test JSON data via POST method.
+
 `python xsstrike.py -u "http://example.com/search.php" --data '{"q":"query"} --json'`
 
 ### Crawling
