@@ -124,6 +124,9 @@ This option will open your text editor (default is 'nano') and you can simply pa
 
 ![headers demo](https://image.ibb.co/jw5NgV/Screenshot-2018-10-27-18-45-32.png)
 
+If your operating system doesn't support this or you don't want to do this anyway, you can simply add headers from command line seperated by `\n` as follows:
+`python xsstrike.py -u http://example.com/page.php?q=query --headers "Accept-Language: en-US\nCookie: null"`
+
 ### Blind XSS
 Option: `--blind`
 
