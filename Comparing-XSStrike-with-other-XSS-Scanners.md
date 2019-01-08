@@ -1,7 +1,7 @@
 ### I brought the best one in each category
 
 - **KNOXSS**: Best paid XSS scanner.
-- **xsscrapy**: Best xss crawler because it uses scrapy to crawl and performs context analysis to detect XSS.
+- **xsscrapy**: Best xss crawler because it uses context analysis to detect XSS.
 - **Shuriken**: Best payload bruteforcer because it has a browser engine for zero false positive scanning.
 
 
