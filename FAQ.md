@@ -23,7 +23,7 @@ Then you can use the `--blind` option while crawling to make XSStrike inject you
 > You can set up your own server and script instead of getting one from xsshunter.com but I recommend it because it's free, easy and open source.
 
 #### Why XSStrike boasts that it is the most advanced XSS detection suite?
-Because it is.
+There are too many reasons, [take a look](https://github.com/s0md3v/XSStrike/wiki/Comparing-XSStrike-with-other-XSS-Scanners).
 
 #### I like the project, what enhancements and features I can expect in future?
 To see what is being worked on, check the [development board](https://github.com/s0md3v/XSStrike/projects/2) of XSStrike.
