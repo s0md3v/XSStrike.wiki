@@ -12,6 +12,7 @@
 |Crawling|No|Yes|Yes|No|
 |Blind XSS|Yes|Yes|No|No|
 |DOM XSS|Yes|Yes|No|No|
+|URL rewriting support|Yes|Yes|No|Yes|
 |Sends your cookies to an external server|Yes|No|No|No|
 |Context Analysis|Maybe|Yes|Yes|No|
 |Parameter Discovery|Yes|Yes|No|No|
