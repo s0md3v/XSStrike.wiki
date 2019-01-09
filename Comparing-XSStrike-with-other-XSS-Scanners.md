@@ -31,7 +31,7 @@
 
 ### Performance
 
-I tested the tools against a comprehensive XSS testbed and here are the results:
+I tested the tools against [this](hhttp://public-firing-range.appspot.com/) comprehensive XSS testbed and here are the results:
 
 | | KNOXSS | XSStrike | xsscapy | Shuriken |
 |-|--------|----------|---------|----------|
