@@ -151,6 +151,27 @@ The fuzzer is meant to test filters and Web Application Firewalls. It is painful
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --fuzzer`
 
+### Logging
+
+Option: `--console-log-level` | `Default: INFO`
+
+It is possible to choose a minimum logging level to display xsstrike logs in the console:
+`
+python xsstrike.py -u "http://example.com/search.php?q=query" --console-log-level WARNING`
+
+
+Option: `--file-log-level` | `Default: None`
+
+If specified, xsstrike will also write all logs with equal logging level or higher to a file:
+`
+python xsstrike.py -u "http://example.com/search.php?q=query" --console-log-level DEBUG`
+
+Option: `--log-file` | `Default: xsstrike.log`
+
+Name of the file where logs will be stored. Note that if `--file-log-level`is not specified, this option will not have any effect.
+`
+python xsstrike.py -u "http://example.com/search.php?q=query" --file-log-level INFO --log-file output.log`
+
 ### Using Proxies
 Option: `--proxy` **|** Default `0.0.0.0:8080`
 
