@@ -21,7 +21,7 @@ Welcome to XSStrike wiki!
 - [Fuzzing](https://github.com/s0md3v/XSStrike/wiki/Usage#fuzzing)
 - [Using proxies](https://github.com/s0md3v/XSStrike/wiki/Usage#using-proxies)
 - [Find hidden HTTP parameters](https://github.com/s0md3v/XSStrike/wiki/Usage#find-hidden-parameters)
-- [Verbose Output](https://github.com/s0md3v/XSStrike/wiki/Usage#verbose-output)
+- [Logging](https://github.com/s0md3v/XSStrike/wiki/Usage#logging)
 - [Skip confirmation prompt](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-confirmation-prompt)
 - [Skip DOM scanning](https://github.com/s0md3v/XSStrike/wiki/Usage#skip-poc-generation)
 - [Update](https://github.com/s0md3v/XSStrike/wiki/Usage#update)
