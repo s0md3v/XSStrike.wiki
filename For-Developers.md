@@ -90,6 +90,16 @@ It sends "not-so-malicious" strings defined in `config.py` with random delays to
 ### arjun.py
 It makes requests to the webpage with common parameter names defined in `config.py`, if value of the parameter reflected into the webpage, it is used for further testing
 
+### log.py
+It allows to get a new logger instance by using the `setup_logger` function. The logger is configured according to the arguments that xsstrike has received on startup and stored in `console_log_level`, `file_log_level` and `log_file` vars and will use a formatter to automatically prepend the required prefix depending on the created log record level. Additionally, the logger instance has  `RUN`, `GOOD` and `VULN` custom logging levels and the following available methods:
+
+- **no_format**: Creates a new log record without automatically adding any prefix. Log level can be specified through the `level` parameter whose default value is `INFO`
+
+- **debug_json**: Converts the received dict to json and appends it to the end of the new log record which is always created with `DEBUG` level.
+
+- **red_line**: Creates a red line which can be used as separator. Amount of `-` characters and log level can be specified through `amount` and `level` paramets.  
+
+
 ## Workflow
 ### Testing a webpage
 - Start with the first parameter and it's replace its value with `xsschecker` defined in `config.py`.
