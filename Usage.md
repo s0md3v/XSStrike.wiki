@@ -1,13 +1,12 @@
 ```
 usage: xsstrike.py [-h] [-u TARGET] [--data DATA] [-t THREADS] [--seeds SEEDS] [--json] [--path]
                    [--fuzzer] [--update] [--timeout] [--params] [--crawl] [--blind]
-                   [--verbose] [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
+                   [--skip-dom] [--headers] [--proxy] [-d DELAY] [-e ENCODING]
 
 optional arguments:
   -h, --help            show this help message and exit
   -u, --url             target url
   --data                post data
-  -v, --verbose         verbose output
   -f, --file            load payloads from a file
   -t, --threads         number of threads
   -l, --level           level of crawling
@@ -186,13 +185,6 @@ Option: `--skip`
 If you want XSStrike to continue the scan if a working payload found without asking you if you want to continue scanning then you can use this option. It will skip POC generation as well.
 
 `python xsstrike.py -u "http://example.com/search.php?q=query" --skip`
-
-### Verbose Output
-Option: `-v` or `--verbose`
-
-It is possible to make XSStrike output more information about what's happening under the hood by using `-v` option as follows:
-
-`python xsstrike.py -u "http://example.com/search.php?q=query" -v`
 
 ### Skip DOM Scanning
 Option: `--skip-dom`
