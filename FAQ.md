@@ -8,8 +8,8 @@ Follow the following steps after downloading the archive:
 - `tar -xzf geckodriver-v0.23.0-linux64.tar.gz -C geckodriver`
 - `export PATH=$PATH:$PWD/geckodriver`
 
-Windows users can follow [this](www.google.co.in/search?q=geckodriver+in+windows).
-Mac users can follow [this](www.google.co.in/search?q=geckodriver+in+mac).
+Windows users can follow [this](https://www.google.co.in/search?q=geckodriver+in+windows).
+Mac users can follow [this](https://www.google.co.in/search?q=geckodriver+in+mac).
 
 #### It says fuzzywuzzy is not installed but it is.
 Well it's because XSStrike runs on python3 and you have to install the module with `pip3` as follows:
