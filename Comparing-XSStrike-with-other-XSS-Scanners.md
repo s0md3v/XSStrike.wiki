@@ -17,7 +17,6 @@
 |Context Analysis|Maybe|Yes|Yes|No|
 |Parameter Discovery|Yes|Yes|No|No|
 |Custom payloads|No|Yes|No|Yes|
-|Zero false positives|Yes|Yes|No|Yes|
 |Supports payload encoding|No|Yes|No|No|
 |JSON data support|No|Yes|No|No|
 |Basic SQLi detection|Yes|No|Yes|No|
@@ -27,11 +26,12 @@
 |Custom HTTP headers support|Yes|Yes|No|No|
 |Proxy support|No|Yes|No|No|
 |Customizable|No|Yes|Yes*|Yes*|
-|Total Score|**9**|**17**|**7**|**4**|
+|Outdated JS libs scanning|No|Yes|No|No|
+|Total Score|**8**|**17**|**7**|**4**|
 
 ### Performance
 
-I tested the tools against [this](hhttp://public-firing-range.appspot.com/) comprehensive XSS testbed and here are the results:
+I tested the tools against [this](https://public-firing-range.appspot.com/) comprehensive XSS testbed and here are the results:
 
 | | KNOXSS | XSStrike | xsscapy | Shuriken |
 |-|--------|----------|---------|----------|
