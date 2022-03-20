@@ -50,7 +50,7 @@ Option: `--json`
 
 This switch can be used to test JSON data via POST method.
 
-`python xsstrike.py -u "http://example.com/search.php" --data '{"q":"query"} --json'`
+`python xsstrike.py -u "http://example.com/search.php" --data '{"q":"query"}' --json`
 
 ### Crawling
 Option: `--crawl`
@@ -85,13 +85,6 @@ You can load payloads from a file and check if they work. XSStrike will not perf
 `python3 xsstrike.py -u "http://example.com/page.php?q=query" -f /path/to/file.txt`
 
 Using `default` as file path with load XSStrike's default payloads.
-
-### Find hidden parameters
-Option: `--params`
-
-Find hidden parameters by parsing HTML & bruteforcing.
-
-`python xsstrike.py -u "http://example.com/page.php" --params`
 
 ### Number of threads
 Option: `-t` or `--threads` | Default: `2`
